@@ -1,6 +1,6 @@
 # Hi, I'm Danish Khan
 
-**AI Filmmaker — I turn ideas into films people actually watch.**
+**Software engineer turned AI filmmaker — I turn ideas into films people actually watch.**
 
 I make faceless YouTube videos, AI character animation with lip-sync, VSL and direct-response ads, and documentary edits — cut for retention, built for results.
 
