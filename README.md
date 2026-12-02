@@ -15,8 +15,6 @@ I make faceless YouTube videos, AI character animation with lip-sync, VSL and di
 
 - [StreamClip](https://github.com/Dani-Google/streamclip) — turn live streams into captioned vertical shorts
 - [GTA 6 Guide](https://github.com/Dani-Google/gta6-guide) — a complete GTA 6 guide: 28 pages, 19 verified cheat codes
-- [Blog](https://github.com/Dani-Google/blog) — AI tools, video, and what actually works
-- [Portfolio](https://github.com/Dani-Google/Dani-Google.github.io) — selected work, built frame by frame
 - [Apple Design Skill](https://github.com/Dani-Google/dani-apple-design-skill) — Apple's 123-page Human Interface Guidelines as an AI skill
 
 ## Tools I use
@@ -29,8 +27,6 @@ Learning in public — 35+ PRs merged across open-source projects, from docs and
 
 ## Find me
 
-- 🌐 Portfolio: https://dani-google.github.io/
-- ✍️ Blog: https://dani-google.github.io/blog/
 - 𝕏 X: [@Danishroy99](https://x.com/Danishroy99)
 
 ---
